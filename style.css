@@ -2,6 +2,9 @@
 
 body {
     background-color: var(--light-500);
+    color: var(--primary-700);
+    line-height: normal;
+
     margin:  0;
     padding: 0;
 }
@@ -38,6 +41,28 @@ p {
     margin: 0;
 }
 
+@media (max-width: 900px){
+    #technologies button {
+        display: none;
+    }
+
+    #technologies horizontal-container horizontal-container{
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 1rem;
+    }
+
+    main two-col-grid {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #recent-projects project-container {
+        width: 20rem;
+    }
+    
+}
+
 .cosmetic-text {
     font-size: var(--step--1);
     color: var(--secondary-500);
@@ -52,6 +77,10 @@ hr {
 
 }
 
+button:focus { 
+    filter: drop-shadow(4px 4px 4px var(--shadow));
+}
+
 nav {
     background-color: var(--primary-500);
     padding: var(--space-s) var(--space-l);
@@ -60,6 +89,18 @@ nav {
     align-items: center;
     box-shadow: 0 4px 4px 0 var(--shadow);
 }
+
+horizontal-container {
+    display: flex;
+    flex-direction: row;
+}
+
+two-col-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5em
+}
+
 
 /* Targets the logo in the navbar */
 nav svg {
@@ -145,7 +186,8 @@ header horizontal-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: var(--space-xs)
+    gap: var(--space-xs);
+    width: var(--space-3xl);
 }
 
 .tech-container hr {
@@ -156,7 +198,6 @@ header horizontal-container {
 .tech-container img {
     width: var(--space-3xl);
 }
-
 
 #recent-projects {
     margin: var(--space-l);
