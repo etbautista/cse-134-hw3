@@ -41,7 +41,7 @@ p {
     margin: 0;
 }
 
-@media (max-width: 900px){
+@media (max-width: 1400px){
     #technologies button {
         display: none;
     }
@@ -57,10 +57,43 @@ p {
         flex-direction: column;
     }
 
-    #recent-projects project-container {
-        width: 20rem;
+    project-container img {
+        display: none;
     }
     
+    header picture img {
+        display: none;
+    }
+
+    header img {
+        width: 50%;
+    }
+
+    #about-me horizontal-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #section-1 horizontal-container{
+        display: contents;
+    }
+
+    footer form horizontal-container:first-of-type {
+        display: contents;
+    }
+
+    #about-page horizontal-container{
+        display: contents;
+    }
+}
+
+@media (min-width: 1400px){
+    .hero-text {
+        width: 50rem;
+    }
+    .hero-text img {
+        display: none;
+    }
 }
 
 .cosmetic-text {
@@ -128,6 +161,9 @@ a:focus{
 
 header, main {
     padding: var(--space-l) var(--space-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* Targets the hero section's horizontal container */
@@ -137,10 +173,19 @@ header horizontal-container {
 
 }
 
+main h1, p {
+    width: 100%;
+}
+
 .hero-text {
     display: flex;
     flex-direction: column;
     gap: var(--space-s);
+    align-items: center;
+}
+
+.hero-text p {
+    width: 100%;
 }
 
 .hero-text hr {
@@ -268,6 +313,10 @@ project-tag[data-status="developer"] {
 
 project-tag p {
     color: var(--light-300);
+}
+
+#about-me horizontal-container{
+    gap: 1rem;
 }
 
 footer {
